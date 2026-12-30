@@ -178,29 +178,21 @@ Potential approaches include:
 Any data-dependent feature selection will be performed within the training and cross-validation workflow to prevent data leakage.
 
 ## 05 — Modeling Plan
+## Modeling Approach
 
-The modeling stage will compare traditional statistical models with nonlinear machine learning approaches.
+The primary modeling approach for this project is Principal Component Regression (PCR), which combines unsupervised dimensionality reduction with supervised regression.
 
-### Baseline Model
+Given the high dimensionality of the dataset, Principal Component Analysis (PCA) will be used to transform the original predictors into a smaller set of uncorrelated principal components.
 
-A simple baseline model will be established to determine whether more complex models provide meaningful improvements in predictive performance.
+The number of principal components will be determined by examining cumulative explained variance and cross-validated predictive performance. Linear regression will then be performed using the selected principal components.
 
-For regression tasks, the baseline will predict the mean or median of the target variable.
+Model performance will be compared against a simple baseline and evaluated using appropriate regression metrics and cross-validation.
 
-### Candidate Models
+### Future Extension
 
-Depending on the selected prediction target, potential models include:
+Partial Least Squares Regression (PLSR) will be explored as a potential extension to this project. Unlike PCR, PLSR incorporates information about the response variable when constructing components.
 
-| Model | Purpose |
-|---|---|
-| Multiple Linear Regression | Establish an interpretable statistical benchmark |
-| Ridge Regression | Reduce overfitting through L2 regularization |
-| LASSO Regression | Perform regularization and feature selection |
-| Random Forest | Capture nonlinear relationships and interactions |
-| Gradient Boosting | Evaluate sequential ensemble learning |
-
-The final selection of models will depend on the prediction target, feature characteristics, and exploratory findings.
-
+A future comparison between PCR and PLSR will investigate whether supervised dimensionality reduction improves predictive performance.
 ## 06 — Model Evaluation
 
 Model performance will be evaluated using appropriate statistical metrics and validation procedures.
