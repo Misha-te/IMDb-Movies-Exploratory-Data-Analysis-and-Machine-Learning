@@ -23,6 +23,7 @@ The objective is to identify meaningful relationships between movie characterist
 - Approximately 66.9% of Metascore observations are missing. This feature was retained because professional critics' ratings may provide useful predictive information.
 - No completely duplicated observations were identified.
 - Eight features were removed while retaining all 1,000 movie observations.
+![Image description](resource/Before_and_after_cleaning_comparison.png)
 
 ## Data
 
