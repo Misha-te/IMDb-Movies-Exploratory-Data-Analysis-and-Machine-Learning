@@ -1,11 +1,12 @@
-
 # IMDb Movies: Exploratory Data Analysis and Machine Learning
+
+**Author:** Misha
 
 ## Project Overview
 
 This project explores an IMDb movie dataset using Python, statistical analysis, and machine learning. The objective is to understand movie characteristics, identify relationships between variables, and develop predictive models using relevant features.
 
-The dataset contains 98 features, including movie genres, duration, ratings, and other movie-related attributes.
+The original dataset contains 1,000 movies and 98 features, including movie genres, duration, ratings, and other movie-related attributes.
 
 ## Project Objectives
 
@@ -25,7 +26,24 @@ The dataset contains 98 features, including movie genres, duration, ratings, and
 | 03 — Feature Engineering | Transforming, encoding, and creating features. |
 | 04 — Feature Selection | Identifying relevant predictors and reducing dimensionality. |
 | 05 — Model Training | Developing and comparing predictive models. |
-| 06 — Model Evaluation | Assessing model accuracy and generalization. |
+| 06 — Model Evaluation | Assessing model performance and generalization. |
+
+## Progress
+
+### 01 — Data Exploration
+
+- Examined dataset dimensions, structure, and data types.
+- Generated numerical and categorical summaries.
+- Explored movie characteristics and distributions.
+- Created scatter plots and bar charts to visualize relationships and patterns.
+
+### 02 — Data Cleaning
+
+- Examined the distribution of missing values across features.
+- Removed four columns containing 99.3% to 100% missing values.
+- Checked for duplicate observations and found none.
+- Applied categorical imputation to five related severity features.
+- Retained all 1,000 movie observations.
 
 ## Technologies and Libraries
 
@@ -37,10 +55,21 @@ The dataset contains 98 features, including movie genres, duration, ratings, and
 - **Jupyter Notebook** — Interactive development
 - **VS Code** — Development environment
 
+## Limitations
+
+Some features contain substantial missing information. The imputation methods used during data cleaning may introduce bias and alter the original distributions. These limitations will be considered during model development and evaluation.
+
 ## Project Status
 
 **In Progress**
 
-The project is currently in the data exploration stage, focusing on descriptive statistics, numerical and categorical summaries, and data visualizations. No predictive modeling has been conducted yet.
+- [x] Data Exploration
+- [ ] Data Cleaning — In Progress
+- [ ] Feature Engineering
+- [ ] Feature Selection
+- [ ] Model Training
+- [ ] Model Evaluation
 
-The final prediction target and modeling approach will be determined following further data exploration and preprocessing.
+The project is currently in the data cleaning stage, focusing on handling missing values and improving data quality while minimizing data loss.
+
+The final prediction target and modeling approach will be determined following further exploration and preprocessing. No predictive modeling has been conducted yet.
